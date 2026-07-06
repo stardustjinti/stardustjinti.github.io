@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 340">
+  <!-- Profile photo placeholder.
+       Replace with assets/img/profile.jpg and update the <img> tag
+       in index.html (see README.md). -->
+  <rect width="280" height="340" fill="#e8eef5"/>
+  <circle cx="140" cy="125" r="55" fill="#b8c7d9"/>
+  <path d="M50 340 C50 250 230 250 230 340 Z" fill="#b8c7d9"/>
+  <text x="140" y="322" font-family="Georgia, serif" font-size="14"
+        fill="#5b6572" text-anchor="middle">Replace with your photo</text>
+</svg>
